@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Poppins:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
 
 :root {
     --green: #add981;
@@ -36,7 +36,7 @@ body {
 .big-title {
     margin: 0 0 28px;
     color: white;
-    font: 400 clamp(2.7rem, 7vw, 5rem)/1.12 'Abril Fatface', cursive;
+    font: 400 clamp(2.7rem, 7vw, 5rem)/1.12 'Poppins', sans-serif;
     text-shadow: 0 2px 12px rgba(0,0,0,.4);
 }
 .scroll-down { display: inline-flex; align-items: center; gap: 10px; color: white; text-decoration: none; font-weight: 600; }
@@ -48,7 +48,7 @@ body {
 .service-details { max-width: 220px; margin: 14px 0 0; font-size: 1rem; font-weight: 600; }
 
 .bests-items, .all-plants { margin: 72px 5%; }
-.section-title { position: relative; margin: 0 0 28px; font: 400 clamp(2rem, 4vw, 3.1rem)/1.2 'Abril Fatface', cursive; }
+.section-title { position: relative; margin: 0 0 28px; font: 400 clamp(2rem, 4vw, 3.1rem)/1.2 'Poppins', sans-serif; }
 .section-title::before { position: absolute; bottom: -8px; left: 0; width: 52px; height: 6px; background: var(--green); content: ''; }
 .bests-plants { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
 .plant-box {
@@ -63,10 +63,10 @@ body {
     transition: transform .25s ease, box-shadow .25s ease;
 }
 .plant-box:hover { transform: translateY(-4px); box-shadow: 0 12px 25px rgba(0,0,0,.22); }
-.plant1 { background-image: url('./plante1.webp'); }
-.plant2 { background-image: url('./plante2.webp'); }
-.plant3 { background-image: url('./plante3(1).webp'); }
-.plant4 { background-image: url('./plante4.jpg'); }
+.plant1 { background-image: url('./plante1.jpg'), url('./plante1.webp'); }
+.plant2 { background-image: url('./plante2.jpg'), url('./plante2.webp'); }
+.plant3 { background-image: url('./plante3.jpg'), url('./plante3(1).webp'); }
+.plant4 { background-image: url('./plante4.jpg'), url('./plante4(1).webp'), url('./plante4.webp'); }
 .plant-details {
     position: absolute;
     right: 0;
@@ -80,10 +80,10 @@ body {
 .plant-price { margin: 5px 0 0; color: #d5f4b2; font-size: .95rem; font-weight: 700; }
 
 .plants-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(230px, 1fr)); gap: 16px; }
-.plant-grid1 { grid-column: 1 / 3; grid-row: 1 / 3; background-image: url('./plante(3).webp'); }
-.plant-grid2 { grid-column: 3; grid-row: 1; background-image: url('./plante8(2).webp'); }
-.plant-grid3 { grid-column: 4; grid-row: 1; background-image: url('./plante7.webp'); }
-.plant-grid4 { grid-column: 3 / 5; grid-row: 2; background-image: url('./plante6(2).webp'); }
+.plant-grid1 { grid-column: 1 / 3; grid-row: 1 / 3; background-image: url('./plante.jpg'), url('./plante(2).webp'), url('./plante(3).webp'); }
+.plant-grid2 { grid-column: 3; grid-row: 1; background-image: url('./plante8.jpg'), url('./plante8.webp'), url('./plante8(1).webp'), url('./plante8(2).webp'); }
+.plant-grid3 { grid-column: 4; grid-row: 1; background-image: url('./plante7.jpg'), url('./plante7.webp'); }
+.plant-grid4 { grid-column: 3 / 5; grid-row: 2; background-image: url('./plante6.jpg'), url('./plante6.webp'), url('./plante6(1).webp'), url('./plante6(2).webp'); }
 
 .footer { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin: 24px 5%; padding: 18px 0; border-top: 1px solid #e5e5e5; }
 .footer p { margin: 0; }
