@@ -115,3 +115,78 @@ body {
     .footer { align-items: flex-start; flex-direction: column; font-size: .9rem; }
 }
 
+
+
+/* Aperçu plein écran des plantes */
+.plant-card { cursor: zoom-in; }
+.plant-card:focus-visible { outline: 4px solid var(--green); outline-offset: 4px; }
+
+.plant-preview {
+    width: 100vw;
+    height: 100dvh;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    border: 0;
+    background: rgba(12, 14, 12, .97);
+    color: white;
+}
+.plant-preview[open] {
+    display: grid;
+    grid-template-columns: 76px minmax(0, 1fr) 76px;
+    align-items: center;
+}
+.plant-preview::backdrop { background: rgba(0, 0, 0, .86); backdrop-filter: blur(4px); }
+.preview-content {
+    display: flex;
+    min-width: 0;
+    height: 100%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 24px 8px;
+}
+#preview-image {
+    display: block;
+    width: 100%;
+    height: calc(100dvh - 130px);
+    object-fit: contain;
+    border-radius: 8px;
+}
+.preview-caption { text-align: center; }
+.preview-caption h2 { margin: 0; color: white; font-size: 1.25rem; }
+.preview-caption p { margin: 4px 0 0; color: #d5f4b2; font-weight: 700; }
+.preview-close, .preview-arrow {
+    z-index: 1;
+    display: grid;
+    place-items: center;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .14);
+    color: white;
+    cursor: pointer;
+    transition: background .2s ease, transform .2s ease;
+}
+.preview-close:hover, .preview-arrow:hover { background: rgba(255, 255, 255, .28); transform: scale(1.06); }
+.preview-close:focus-visible, .preview-arrow:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+.preview-close {
+    position: fixed;
+    top: 18px;
+    right: 20px;
+    width: 48px;
+    height: 48px;
+    font-size: 2.4rem;
+    line-height: 1;
+}
+.preview-arrow { width: 52px; height: 52px; font-size: 3rem; line-height: 1; }
+@media (max-width: 600px) {
+    .plant-preview[open] { grid-template-columns: 42px minmax(0, 1fr) 42px; }
+    .preview-content { padding: 64px 2px 20px; }
+    #preview-image { height: calc(100dvh - 160px); }
+    .preview-arrow { width: 38px; height: 38px; font-size: 2.4rem; }
+    .preview-close { top: 10px; right: 10px; width: 42px; height: 42px; }
+    .preview-caption h2 { font-size: 1rem; }
+}
