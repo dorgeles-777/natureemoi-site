@@ -17,7 +17,7 @@ body {
     min-height: 100vh;
     padding: 20px 5%;
     position: relative;
-    background: linear-gradient(90deg, rgba(0,0,0,.42), rgba(0,0,0,.05)), url('./arri�re plan.jpg') center / cover no-repeat;
+    background: linear-gradient(90deg, rgba(0,0,0,.42), rgba(0,0,0,.05)), url('./arri%C3%A8re%20plan.jpg') center / cover no-repeat;
 }
 .header { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .header img { display: block; width: 120px; height: 120px; object-fit: contain; }
